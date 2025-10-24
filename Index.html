@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Acme — Professional Landing Page</title>
+  <!-- Tailwind Play CDN for quick styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --accent: #0ea5a4; }
+    html,body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    /* subtle container width constraint for large screens */
+    .container-max { max-width: 1200px; margin-left: auto; margin-right: auto; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- NAV -->
+  <header class="bg-white/60 backdrop-blur sticky top-0 z-40 shadow-sm">
+    <div class="container-max px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-sky-500 to-teal-400 flex items-center justify-center text-white font-bold">A</div>
+        <div>
+          <div class="text-lg font-semibold">Acme</div>
+          <div class="text-xs text-gray-500 -mt-1">Product & Solutions</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#features" class="hover:text-sky-600">Features</a>
+        <a href="#pricing" class="hover:text-sky-600">Pricing</a>
+        <a href="#about" class="hover:text-sky-600">About</a>
+        <a href="#contact" class="hover:text-sky-600">Contact</a>
+        <button class="ml-2 px-4 py-2 rounded-md bg-gradient-to-r from-sky-500 to-teal-400 text-white text-sm shadow">Get Started</button>
+      </nav>
+
+      <!-- Mobile menu button -->
+      <div class="md:hidden">
+        <button id="menuBtn" class="p-2 rounded-md hover:bg-gray-100">
+          <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu panel -->
+    <div id="mobileMenu" class="md:hidden hidden border-t">
+      <div class="px-6 py-4 flex flex-col gap-3">
+        <a href="#features" class="py-2">Features</a>
+        <a href="#pricing" class="py-2">Pricing</a>
+        <a href="#about" class="py-2">About</a>
+        <a href="#contact" class="py-2">Contact</a>
+        <button class="mt-2 px-4 py-2 rounded-md bg-gradient-to-r from-sky-500 to-teal-400 text-white">Get Started</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="container-max px-6 py-16 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">Build beautiful products. Ship faster.</h1>
+          <p class="mt-4 text-gray-600 max-w-xl">Acme helps teams design, build and scale digital products with simplicity — intuitive tools, reliable infrastructure, and first-class support to take your idea from prototype to production.</p>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-4">
+            <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 rounded-md bg-gradient-to-r from-sky-500 to-teal-400 text-white font-semibold shadow">Get Started</a>
+            <a href="#about" class="inline-flex items-center justify-center px-6 py-3 rounded-md border border-gray-200 bg-white text-sm">Learn More</a>
+          </div>
+
+          <ul class="mt-8 flex flex-wrap gap-4 text-sm text-gray-500">
+            <li class="flex items-center gap-2"><strong class="text-gray-700">99.95%</strong> uptime</li>
+            <li class="flex items-center gap-2">&middot; <strong class="text-gray-700">Enterprise-ready</strong></li>
+            <li class="flex items-center gap-2">&middot; <strong class="text-gray-700">SLA &amp; support</strong></li>
+          </ul>
+        </div>
+
+        <!-- Hero visual -->
+        <div class="bg-white rounded-2xl shadow-lg p-6">
+          <div class="w-full h-80 rounded-lg bg-gradient-to-tr from-sky-50 to-emerald-50 border border-gray-100 flex items-center justify-center">
+            <!-- Placeholder for product screenshot / illustration -->
+            <div class="text-center text-gray-400">
+              <svg xmlns="http://www.w3.org/2000/svg" class="mx-auto h-16 w-16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 7h18M3 12h18M3 17h18"/></svg>
+              <p class="mt-4">Product mockup / dashboard screenshot</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="bg-white py-16">
+      <div class="container-max px-6">
+        <div class="text-center max-w-2xl mx-auto">
+          <h2 class="text-2xl font-bold">What we offer</h2>
+          <p class="mt-2 text-gray-600">Everything you need to build, deploy and monitor modern applications — in one unified platform.</p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="p-6 bg-gray-50 rounded-lg border">
+            <h3 class="font-semibold">Fast Setup</h3>
+            <p class="mt-2 text-sm text-gray-500">Get up and running in minutes with guided onboarding and templates.</p>
+          </div>
+
+          <div class="p-6 bg-gray-50 rounded-lg border">
+            <h3 class="font-semibold">Scalable Infrastructure</h3>
+            <p class="mt-2 text-sm text-gray-500">Auto-scaling, load balancing and global CDN included.</p>
+          </div>
+
+          <div class="p-6 bg-gray-50 rounded-lg border">
+            <h3 class="font-semibold">Security & Compliance</h3>
+            <p class="mt-2 text-sm text-gray-500">SOC2, GDPR-ready controls and role-based access.</p>
+          </div>
+
+          <div class="p-6 bg-gray-50 rounded-lg border">
+            <h3 class="font-semibold">Observability</h3>
+            <p class="mt-2 text-sm text-gray-500">Logs, metrics and tracing in a single dashboard.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="py-16 container-max px-6">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-2xl font-bold">Pricing</h2>
+        <p class="mt-2 text-gray-600">Simple, transparent pricing for teams of any size.</p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 bg-white rounded-lg border shadow-sm">
+          <div class="text-sm font-semibold text-gray-500">Starter</div>
+          <div class="mt-4 text-3xl font-extrabold">Free</div>
+          <p class="mt-3 text-sm text-gray-500">For personal projects and experiments.</p>
+          <ul class="mt-4 text-sm text-gray-600 space-y-2">
+            <li>1 project</li>
+            <li>Basic support</li>
+            <li>Community resources</li>
+          </ul>
+          <button class="mt-6 w-full py-2 rounded-md bg-gray-100">Create free account</button>
+        </div>
+
+        <div class="p-6 bg-gradient-to-r from-sky-50 to-emerald-50 rounded-lg border-2 border-sky-100 transform scale-100">
+          <div class="text-sm font-semibold text-gray-500">Pro</div>
+          <div class="mt-4 text-3xl font-extrabold">₹999<span class="text-base font-medium">/mo</span></div>
+          <p class="mt-3 text-sm text-gray-500">For growing teams and SMBs.</p>
+          <ul class="mt-4 text-sm text-gray-600 space-y-2">
+            <li>Unlimited projects</li>
+            <li>Priority support</li>
+            <li>Advanced analytics</li>
+          </ul>
+          <button class="mt-6 w-full py-2 rounded-md bg-sky-600 text-white">Start Pro</button>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg border shadow-sm">
+          <div class="text-sm font-semibold text-gray-500">Enterprise</div>
+          <div class="mt-4 text-3xl font-extrabold">Custom</div>
+          <p class="mt-3 text-sm text-gray-500">For large organisations with bespoke needs.</p>
+          <ul class="mt-4 text-sm text-gray-600 space-y-2">
+            <li>SAML SSO</li>
+            <li>Dedicated support</li>
+            <li>Service level agreements</li>
+          </ul>
+          <button class="mt-6 w-full py-2 rounded-md border">Contact sales</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / TESTIMONIALS -->
+    <section id="about" class="bg-white py-16">
+      <div class="container-max px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+          <div>
+            <h3 class="text-xl font-bold">Trusted by teams worldwide</h3>
+            <p class="mt-3 text-gray-600">Acme powers product teams from startups to Fortune 500s. Our customers value reliability, speed and a delightful experience.</p>
+
+            <div class="mt-6 space-y-4">
+              <blockquote class="p-4 rounded-lg bg-gray-50 border-l-4 border-sky-200">
+                <p class="text-gray-700">"Using Acme cut our release time in half. Exceptional support and a fantastic dashboard."</p>
+                <footer class="mt-2 text-sm text-gray-500">— Priya, Head of Product</footer>
+              </blockquote>
+
+              <blockquote class="p-4 rounded-lg bg-gray-50 border-l-4 border-sky-200">
+                <p class="text-gray-700">"Robust, predictable, and simple to use — exactly what our engineering team needed."</p>
+                <footer class="mt-2 text-sm text-gray-500">— Rajesh, Engineering Manager</footer>
+              </blockquote>
+            </div>
+          </div>
+
+          <div class="rounded-lg overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=1200&q=60" alt="office" class="w-full h-80 object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container-max px-6 py-16">
+      <div class="max-w-3xl mx-auto bg-white rounded-lg shadow p-8">
+        <h3 class="text-xl font-bold">Get in touch</h3>
+        <p class="mt-2 text-gray-600">Have questions or want a demo? Drop a message and we'll respond within 1 business day.</p>
+
+        <form class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4" onsubmit="event.preventDefault(); alert('This is a demo form — wire up your backend to submit.');">
+          <input class="p-3 border rounded-md" placeholder="Full name" required>
+          <input class="p-3 border rounded-md" placeholder="Email" type="email" required>
+          <input class="p-3 border rounded-md md:col-span-2" placeholder="Company (optional)">
+          <textarea class="p-3 border rounded-md md:col-span-2" placeholder="How can we help?" rows="4" required></textarea>
+          <button class="md:col-span-2 py-3 rounded-md bg-gradient-to-r from-sky-500 to-teal-400 text-white font-semibold">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-gray-300 py-8">
+    <div class="container-max px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div>
+        <div class="text-white font-semibold">Acme</div>
+        <p class="mt-2 text-sm">Reliable infrastructure and delightful tooling to ship better products, faster.</p>
+      </div>
+
+      <div>
+        <div class="font-semibold">Resources</div>
+        <ul class="mt-2 text-sm space-y-2">
+          <li>Docs</li>
+          <li>Guides</li>
+          <li>API Reference</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="font-semibold">Company</div>
+        <ul class="mt-2 text-sm space-y-2">
+          <li>About</li>
+          <li>Careers</li>
+          <li>Contact</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-8 text-center text-xs text-gray-500">© 2025 Acme. All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
